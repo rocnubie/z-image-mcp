@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.rocnubie/z-image-mcp",
+  "title": "Z-Image MCP",
+  "description": "Z-Image is an online interface for the Z-Image generation model with fast inference and prompt",
+  "version": "0.1.0",
+  "websiteUrl": "https://z-image.club",
+  "repository": {
+    "url": "https://github.com/rocnubie/z-image-mcp",
+    "source": "github"
+  }
+}
